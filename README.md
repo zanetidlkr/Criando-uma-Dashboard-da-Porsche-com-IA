@@ -15,7 +15,7 @@ Criar um dashboard visual e funcional que transforme os dados de vendas da Porsc
 
 ## 🧠 Como funciona
 
-Os dados ficam na planilha `gpt.xlsx`. Com o apoio do GPT, essas informações foram organizadas e transformadas em um dashboard no arquivo `index.html`, que reúne estrutura, estilo e lógica em um só lugar.
+Os dados ficam na planilha `base de dados sanitizada.xlsx`. Com o apoio do GPT, essas informações foram organizadas e transformadas em um dashboard no arquivo `index.html`, que reúne estrutura, estilo e lógica em um só lugar.
 
 ## 📚 Conceitos aplicados
 
@@ -30,7 +30,7 @@ Os dados ficam na planilha `gpt.xlsx`. Com o apoio do GPT, essas informações f
 ```
 📦 dashboard-porsche
  ┣ 📄 index.html   → dashboard (página principal)
- ┣ 📊 gpt.xlsx     → base de dados de vendas
+ ┣ 📊 base de dados sanitizada.xlsx     → base de dados de vendas
  ┗ 📄 README.md    → documentação do projeto
 ```
 
